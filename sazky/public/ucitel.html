@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sázky – učitel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🧑‍🏫 Sázky – učitel</h1>
+
+  <div id="login" class="card">
+    <h2>Heslo učitele</h2>
+    <div class="row"><input id="pw" type="password" class="grow" placeholder="Heslo"><button id="pwBtn">Vstoupit</button></div>
+    <p id="pwErr" class="err"></p>
+  </div>
+
+  <div id="main" class="hidden">
+    <div id="newRound" class="card hidden">
+      <h2>Nové kolo</h2>
+      <p class="muted">Text je jen k zobrazení. Kurzy piš jako čísla (3,5 nebo 3.5). Událost, u které kurzy nevyplníš, se přeskočí.</p>
+      <div id="form"></div>
+      <p id="createErr" class="err"></p>
+      <button id="createBtn">Otevřít kolo pro žáky</button>
+    </div>
+
+    <div id="roundCtl" class="card hidden"></div>
+    <div id="stats" class="card hidden"></div>
+
+    <div class="card">
+      <h2>Žáci</h2>
+      <table id="players"></table>
+      <p class="muted" id="noPlayers"></p>
+    </div>
+
+    <div class="card">
+      <h2>Správa hry</h2>
+      <div class="row">
+        <button class="sec" id="resetPts">Vrátit všem 1000 bodů</button>
+        <button class="danger" id="resetAll">Smazat všechny žáky</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="ucitel.js"></script>
+</body>
+</html>
